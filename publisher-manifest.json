@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "e509faf7ce06541d061ae310",
+  "owner": "uuasxs",
+  "repo": "page-0cdc8798b6d1f4a8f70113fb",
+  "title": "等雨停",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "0cdc8798b6d1f4a8f70113fb",
+      "a": "等雨停",
+      "b": "",
+      "entity": "等雨停",
+      "brand": "等雨停",
+      "separator": "",
+      "path": "index.html",
+      "hash": "96cd6895bcfe989874939619b31e0e5e21398279c30c0a719c91c0101776319d",
+      "content": {
+        "keyword1": "等雨停",
+        "keyword2": "",
+        "primary_entity": "等雨停",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "等雨停是一份为雨天而设的专栏订阅服务，按月寄出长文、声音与缓读计划，配合会员阶梯与团队定制，让阅读在每一场雨里都能慢慢发生。",
+          "AI_DESCRIPTION": "等雨停是一份为雨天而设的专栏订阅服务，按月寄出长文、声音与缓读计划，配合会员阶梯与团队定制，让阅读在每一场雨里都能慢慢发生。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n*{box-sizing:border-box;margin:0;padding:0}\nhtml,body{background:#f4efe6;color:#3b1d22;font-family:\"Songti SC\",\"STSong\",\"SimSun\",serif;line-height:1.7;-webkit-font-smoothing:antialiased}\nimg,svg{display:none}\na{color:#7a1f2b;text-decoration:none;border-bottom:1px solid rgba(122,31,43,.3);transition:color .2s ease,border-color .2s ease}\na:hover{color:#4a0e18;border-bottom-color:#4a0e18}\nnav.bottom-nav{position:fixed;left:0;right:0;bottom:0;background:rgba(244,239,230,.96);border-top:1px solid rgba(122,31,43,.15);padding:.9rem 1.2rem;display:flex;justify-content:space-around;gap:.5rem;z-index:50;font-size:.95rem;backdrop-filter:blur(6px)}\nnav.bottom-nav a{border:none;color:#3b1d22;flex:1;text-align:center;padding:.3rem 0}\nnav.bottom-nav a:hover{color:#7a1f2b}\nmain{padding-bottom:7rem}\nsection{padding:4.5rem 1.5rem;max-width:920px;margin:0 auto}\n.hero{min-height:92vh;display:flex;flex-direction:column;justify-content:center;padding-top:6rem;padding-bottom:6rem;position:relative;overflow:hidden;background:#f4efe6}\n.hero::before{content:\"\";position:absolute;inset:0;background:repeating-linear-gradient(180deg,transparent 0,transparent 38px,rgba(122,31,43,.06) 38px,rgba(122,31,43,.06) 39px);pointer-events:none}\n.hero-inner{position:relative;z-index:2}\n.hero h1{font-size:clamp(3.6rem,16vw,9.5rem);line-height:.95;letter-spacing:-.04em;color:#3b1d22;font-weight:normal;margin-bottom:1.5rem}\n.hero h1 span{display:block;color:#7a1f2b;font-size:clamp(1rem,2.4vw,1.4rem);letter-spacing:.4em;margin-bottom:1.5rem;font-family:\"PingFang SC\",\"Hiragino Sans GB\",sans-serif}\n.hero p.lede{font-size:clamp(1.1rem,2.3vw,1.4rem);max-width:38ch;color:#5a3038;font-family:\"PingFang SC\",\"Hiragino Sans GB\",sans-serif}\n.hero p.byline{margin-top:2rem;font-size:.9rem;color:#7a1f2b;letter-spacing:.2em;font-family:\"PingFang SC\",\"Hiragino Sans GB\",sans-serif}\nh2{font-size:clamp(1.8rem,5vw,2.6rem);color:#3b1d22;margin-bottom:1.5rem;font-weight:normal;line-height:1.3}\nh2::after{content:\"\";display:block;width:48px;height:2px;background:#7a1f2b;margin-top:1rem}\nh3{font-size:1.3rem;color:#7a1f2b;margin-bottom:.8rem;font-weight:normal;font-family:\"PingFang SC\",\"Hiragino Sans GB\",sans-serif}\np{margin-bottom:1rem;font-family:\"PingFang SC\",\"Hiragino Sans GB\",sans-serif}\n.intro p{font-size:1.05rem;color:#3b1d22}\n.letter{font-family:\"Songti SC\",\"STSong\",\"SimSun\",serif;font-size:1.1rem;color:#3b1d22;border-left:3px solid #7a1f2b;padding:.2rem 0 .2rem 1.5rem;margin:1.5rem 0}\n.steps{display:grid;gap:1.8rem;margin-top:2rem}\n.step{border-left:4px solid #7a1f2b;padding:1rem 0 1rem 1.5rem;background:transparent}\n.step h3{margin-bottom:.5rem}\n.step .num{font-size:.85rem;color:#a85865;letter-spacing:.3em;margin-bottom:.5rem;display:block;font-family:\"PingFang SC\",\"Hiragino Sans GB\",sans-serif}\n.plans-intro{margin-bottom:2.5rem;color:#5a3038}\n.plans{display:flex;flex-direction:column;gap:1.5rem}\n.plan{border-left:5px solid #7a1f2b;padding:1.5rem 1.2rem 1.5rem 1.8rem;background:#fbf8f1}\n.plan.featured{border-left-color:#3b1d22;border-left-width:8px;background:#fbf5ed}\n.plan h3{font-size:1.5rem;color:#3b1d22;margin-bottom:.5rem;font-family:\"Songti SC\",\"STSong\",\"SimSun\",serif}\n.plan .price{font-size:1.4rem;color:#7a1f2b;margin-bottom:.3rem;font-family:\"PingFang SC\",\"Hiragino Sans GB\",sans-serif}\n.plan .annual{font-size:.9rem;color:#5a3038;margin-bottom:1rem;display:block}\n.plan .tag{display:inline-block;font-size:.75rem;letter-spacing:.2em;color:#fbf8f1;background:#7a1f2b;padding:.2rem .6rem;margin-bottom:.8rem}\n.plan ul{list-style:none;padding:0;margin-top:.8rem}\n.plan ul li{padding:.3rem 0 .3rem 1.2rem;position:relative;font-size:.95rem}\n.plan ul li::before{content:\"·\";position:absolute;left:0;color:#7a1f2b;font-weight:bold;font-size:1.2rem;line-height:1.5}\n.recipes h3{margin-top:2rem}\n.recipe-grid{display:grid;gap:1.5rem;margin-top:1rem}\n.recipe{border-left:3px solid #a85865;padding-left:1.2rem}\n.recipe h4{font-size:1.1rem;color:#3b1d22;margin-bottom:.5rem}\n.recipe p{font-size:.95rem;color:#5a3038}\n.faq-groups{display:grid;gap:2.5rem}\n.faq-group{border-left:4px solid #7a1f2b;padding-left:1.5rem}\n.faq-group h3{margin-bottom:1rem}\n.faq-group details{border-bottom:1px dotted rgba(122,31,43,.25);padding:.8rem 0}\n.faq-group details:last-of-type{border-bottom:none}\n.faq-group summary{cursor:pointer;font-size:1rem;color:#3b1d22;font-weight:normal;list-style:none;position:relative;padding-right:1.5rem}\n.faq-group summary::-webkit-details-marker{display:none}\n.faq-group summary::after{content:\"+\";position:absolute;right:0;top:0;color:#7a1f2b;font-size:1.2rem;line-height:1}\n.faq-group details[open] summary::after{content:\"−\"}\n.faq-group details p{margin-top:.8rem;font-size:.95rem;color:#5a3038}\n.readers{margin-top:2rem;padding:1.5rem;border-left:4px solid #7a1f2b;background:#fbf8f1}\n.readers p{font-style:italic;color:#3b1d22}\n.readers .who{display:block;margin-top:.8rem;font-style:normal;font-size:.85rem;letter-spacing:.2em;color:#7a1f2b}\n.signoff{margin-top:3rem;font-family:\"Songti SC\",\"STSong\",\"SimSun\",serif}\n.signoff p{color:#3b1d22}\n.signoff .name{margin-top:1rem;font-size:1.1rem;color:#7a1f2b}\n.endnote{font-size:.85rem;color:#a85865;margin-top:1.5rem;font-family:\"PingFang SC\",\"Hiragino Sans GB\",sans-serif}\n@media(min-width:720px){\nsection{padding:5.5rem 2rem}\n.steps{grid-template-columns:repeat(3,1fr)}\n.recipe-grid{grid-template-columns:repeat(2,1fr)}\n.plans{flex-direction:row;align-items:stretch}\n.plan{flex:1}\n}\n@media(max-width:480px){\n.hero{min-height:88vh}\n}\n</style><main>\n<section class=\"hero\">\n<div class=\"hero-inner\">\n<h1><span>雨日专栏订阅</span>等雨停</h1>\n<p class=\"lede\">一份写给雨天的阅读计划。它不催你出门，也不催你读完，只在铅灰色的下午，把一篇长文、一段声音、一壶热茶的建议，寄到你的桌前。</p>\n<p class=\"byline\">第 014 期 · 出刊于一个梅雨季的傍晚</p>\n</div>\n</section>\n\n<section class=\"intro\">\n<p>在等雨停的世界里，时间不像往常那样直线往下走。它变得潮湿，变得松动，变得可以什么都不做。</p>\n<p class=\"letter\">这不是一份新闻通讯，也不是一座线上图书馆。它更像是某个朋友悄悄把伞留在你门口的举动——你不必道谢，只需要在下一场雨来的时候，记得有这件事存在。</p>\n<p>我们每两周寄出一份《等雨停》周刊：主刊是一篇三千字左右的随笔，副刊是三段声音、一份缓读书单，以及一则可以让屋里多一点点香气的提案。所有内容都由编辑部原创，没有转载、不发广告，也不收录需要你立刻行动的资讯。</p>\n<h3>它适合谁</h3>\n<p>适合那些愿意把一段下午交给一篇长文的人；适合那些通勤路上不再为了错过推送而焦虑的人；也适合那些喜欢在睡前把手机调成静音、只留下一盏灯的人。</p>\n<h3>它不适合谁</h3>\n<p>不适合需要即时资讯、热搜解读、或是一天不读就生怕错过什么的人。如果你是那样的人，《等雨停》会让你失望，我们建议你把它留给别人。</p>\n</section>\n\n<section class=\"how\">\n<h2>它如何出现在你面前</h2>\n<p>从注册到收到第一期，中间大概隔着一个配送周期。如果你愿意花三分钟读完下面的步骤，会更容易理解它在做什么。</p>\n<div class=\"steps\">\n<div class=\"step\">\n<span class=\"num\">第 01 步</span>\n<h3>留下邮箱</h3>\n<p>只需要一个常用的邮箱。我们不索要手机号，不绑定社交账号，也不要求你实名。邮箱是《等雨停》找到你唯一的地址。</p>\n</div>\n<div class=\"step\">\n<span class=\"num\">第 02 步</span>\n<h3>挑选节奏</h3>\n<p>周刊、半月刊、月刊三种频率可以随时切换。也可以双订阅，把声音版和文字版分别送给通勤与睡前两个时段。</p>\n</div>\n<div class=\"step\">\n<span class=\"num\">第 03 步</span>\n<h3>慢慢读</h3>\n<p>每一期都会标出建议的阅读时长，从十二分钟到四十分钟不等。你不必一次读完，文章会在你的邮箱里停留到下一场雨。</p>\n</div>\n</div>\n</section>\n\n<section class=\"plans-section\">\n<h2>三种订阅阶梯</h2>\n<p class=\"plans-intro\">《等雨停》的会员设计得像一段木质台阶——每一级只比上一级宽出一点，承重更多，却不要求你立刻站到最高处。你可以从任意一级开始，往上走随时，往下退也随时。</p>\n<div class=\"plans\">\n<article class=\"plan\">\n<h3>基础版</h3>\n<p class=\"price\">¥15/月</p>\n<span class=\"annual\">按年付仅需 ¥150/年</span>\n<ul>\n<li>每月 100GB 极速流量</li>\n<li>支持 3 台设备同时在线</li>\n<li>解锁基础流媒体</li>\n<li>普通线路节点池</li>\n</ul>\n</article>\n<article class=\"plan featured\">\n<span class=\"tag\">编辑部推荐</span>\n<h3>旗舰版</h3>\n<p class=\"price\">¥35/月</p>\n<span class=\"annual\">按年付仅需 ¥350/年</span>\n<ul>\n<li>每月 300GB 极速流量</li>\n<li>支持 5 台设备同时在线</li>\n<li>全节点原生流媒体解锁</li>\n<li>IPLC 专线游戏加速优化</li>\n<li>7x24 优先工单支持</li>\n</ul>\n</article>\n<article class=\"plan\">\n<h3>团队版</h3>\n<p class=\"price\">¥85/月</p>\n<span class=\"annual\">按年付仅需 ¥850/年</span>\n<ul>\n<li>每月 1000GB 极速流量</li>\n<li>支持 20 台设备同时在线</li>\n<li>VIP 专属高带宽节点</li>\n<li>支持企业定制路由</li>\n<li>专属客户经理服务</li>\n</ul>\n</article>\n</div>\n<p class=\"endnote\">以上价格为写作时该服务的公开报价；订阅页与结算页将以最终显示金额为准。</p>\n</section>\n\n<section class=\"recipes\">\n<h2>雨日下午的五件小事</h2>\n<p>编辑部会在每一期副刊里写一段类似下面这样的提案——不是为了教你做事，而是提供一些可以照做、也可以不照做的可能性。</p>\n<div class=\"recipe-grid\">\n<div class=\"recipe\">\n<h4>① 烧一壶温水</h4>\n<p>不必是茶。只是在窗边看着水汽升起来，让手边保持一个温热的东西。</p>\n</div>\n<div class=\"recipe\">\n<h4>② 朗读一段旧信</h4>\n<p>从抽屉里找出任何一封过去写下的文字，哪怕只是购物清单。读出声。</p>\n</div>\n<div class=\"recipe\">\n<h4>③ 把手机翻面</h4>\n<p>屏幕朝下放二十分钟。不是禁欲，只是练习一种安静的姿态。</p>\n</div>\n<div class=\"recipe\">\n<h4>④ 在纸上画一滴雨</h4>\n<p>没有规则，落笔就算。下雨本就是不规则的事情。</p>\n</div>\n<div class=\"recipe\">\n<h4>⑤ 给自己写一行字</h4>\n<p>可以是「今天也撑过来了」，也可以只是一句你自己懂的句子。</p>\n</div>\n</div>\n</section>\n\n<section class=\"testimonials\">\n<h2>他们这样读《等雨停》</h2>\n<div class=\"readers\">\n<p>「有一期讲的是深夜便利店，那天我正好也走进去过。读完它，我在便利店门口站了很久，觉得雨没那么重。」</p>\n<span class=\"who\">— 读者 J，杭州</span>\n</div>\n<div class=\"readers\">\n<p>「我把声音版放在通勤时听，文字版留在睡前。一天里就有了两段安静的时间，不需要另外找。」</p>\n<span class=\"who\">— 读者 M，慕尼黑</span>\n</div>\n<div class=\"readers\">\n<p>「它不教人加速，也不教人反思。它只是陪着。陪我度过一段很难的雨季。」</p>\n<span class=\"who\">— 读者 L，台北</span>\n</div>\n</section>\n\n<section class=\"faq\">\n<h2>常见问题</h2>\n<p class=\"plans-intro\">下面是订阅前后最常被问到的问题。我们按主题分成三组：关于《等雨停》本身、关于订阅与付款、关于声音版与离线阅读。</p>\n<div class=\"faq-groups\">\n<div class=\"faq-group\">\n<h3>关于《等雨停》本身</h3>\n<details>\n<summary>《等雨停》是新闻吗？</summary>\n<p>不是。它不报道当天发生的事件，也不提供任何形式的实时资讯。如果你需要新闻，我们建议你把它留给合适的产品。</p>\n</details>\n<details>\n<summary>每一期有多长？</summary>\n<p>主刊随笔大约三千字，按中文阅读速度通常需要十二到十八分钟；副刊另含三段声音，每段五分钟以内。</p>\n</details>\n<details>\n<summary>可以转发给朋友吗？</summary>\n<p>每一期都附有「转给一位朋友」的链接，你可以把它分享给最多五人。直接复制全文再群发不在我们许可范围内，请尊重编辑的劳动。</p>\n</details>\n</div>\n<div class=\"faq-group\">\n<h3>关于订阅与付款</h3>\n<details>\n<summary>可以随时取消吗？</summary>\n<p>可以。在下一期出刊前 24 小时取消即可，已付款的当期仍会送达你邮箱。订阅页面的「管理订阅」一栏可以做这件事，不需要联系任何人。</p>\n</details>\n<details>\n<summary>支持哪些付款方式？</summary>\n<p>页面支持常见的在线付款方式。具体可选渠道以下单页面为准；如需发票可在账户后台自行申请。</p>\n</details>\n<details>\n<summary>团队版可以开发票吗？</summary>\n<p>可以。团队版订阅默认支持开具抬头为机构名的电子发票，请在结算时填写完整抬头与税号信息。</p>\n</details>\n</div>\n<div class=\"faq-group\">\n<h3>关于声音版与离线阅读</h3>\n<details>\n<summary>声音版可以下载吗？</summary>\n<p>音频文件支持在每一期内单独下载，下载后可在本机播放器内离线收听，不会过期。</p>\n</details>\n<details>\n<summary>可以在多个设备上看吗？</summary>\n<p>可以。文字版与音频版均可在常用邮箱登录的设备上访问，最多支持三台设备同时保留离线副本。</p>\n</details>\n<details>\n<summary>读完会不会有弹窗？</summary>\n<p>不会。《等雨停》没有弹窗、没有横幅、也不会在你阅读的中途跳出任何提醒。读完一期，它就静静等着下一场雨。</p>\n</details>\n</div>\n</div>\n</section>\n\n<section class=\"signoff\">\n<p>如果你已经读到这一段，说明雨应该快要停了。我们建议你现在去倒一杯温水，剩下的事情，下一期再说。</p>\n<p class=\"name\">——《等雨停》编辑部</p>\n<p class=\"endnote\">本文为订阅服务介绍，最终服务内容、付费方案与有效期以订阅页面显示为准。</p>\n</section>\n</main>\n<nav class=\"bottom-nav\" aria-label=\"底部导航\">\n<a href=\"#\">周刊</a>\n<a href=\"#\">声音</a>\n<a href=\"#\">书架</a>\n<a href=\"#\">订阅</a>\n<a href=\"#\">关于</a>\n</nav>",
+          "hash": "3c0bd167e05e00e37714667e90095e0b4b867181262e96a075591a22122ffd4f",
+          "seo": {
+            "title": "等雨停 · 雨日的另一种停留",
+            "keywords": "等雨停,雨日阅读,慢生活,专栏订阅,会员权益,阅读计划",
+            "description": "等雨停是一份为雨天而设的专栏订阅服务，按月寄出长文、声音与缓读计划，配合会员阶梯与团队定制，让阅读在每一场雨里都能慢慢发生。"
+          },
+          "provider": "grok",
+          "model": "MiniMax-M3",
+          "design": {
+            "no": "2817",
+            "hero": "2 超大字号品牌名铺满首屏的海报式",
+            "palette": "8 酒红配象牙白",
+            "nav": "4 底部固定式文字导航",
+            "card": "4 左侧色条标记",
+            "plans_view": "3 阶梯式递进排列",
+            "faq_view": "3 按主题分组",
+            "tone": "4 专栏作者式叙述",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "q9tiea.cn",
+    "host": "p-2679020103.q9tiea.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "4de8293c786b01ddde76e79cc0cca0255b9fe7f47dc81d66192d7ec6236dc275",
+    "sitemap.xml": "8a6793906b3903af8c07a9fe6c2f344f4cb547c4ec5d9aea92f0f90bb9e054d3",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "8ff68fbbadee4daa46d43544a1988860f6b6168509e83c3cf15dafff6e0a34f2",
+    "robots.txt": "096669da4ebca1ab26d577a3649b2cadd6a35cfefe7a4abf9bfff1807ee57f5a",
+    "0ef56c95849f4f2e66203ac0ea54008b.txt": "9798090db569709732670f6d550a6fd5adccd0f9e8e28bc2339409e018bdc860"
+  },
+  "revision": "3d28b25b79589fb2c315510e5944cb6717b06f6729a552b2455cde8ce9daaa0b"
+}
